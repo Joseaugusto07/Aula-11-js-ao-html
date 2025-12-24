@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 11</title>
+    <style>
+        button{
+            padding: 8px 16px;
+            border: 1px solid gray;
+            background-color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+   <h1>Mini Calculadora</h1><br><br>
+
+    <input type="number" id="n1" placeholder="Numero 1">
+    <input type="number" id="n2" placeholder="Numero 2"><br><br>
+
+    <button onclick="somar()"> + </button> 
+    <button onclick="subtrair()"> - </button><br><br>
+    <button onclick="multiplicar()"> * </button> 
+    <button onclick="dividir()"> / </button><br><br>
+
+    <div id="resultado"></div>
+
+    <script>
+        function somar() {
+                const n1 = document.querySelector("#n1").value;
+                 const n2 = document.querySelector("#n2").value;  
+                 const resultado = Number(n1) + Number(n2);
+
+                 document.querySelector("#resultado").innerHTML = "Resultado: " + resultado;
+        }
+
+        function subtrair() {
+                const n1 = document.querySelector("#n1").value;
+                 const n2 = document.querySelector("#n2").value;  
+                 const resultado = Number(n1) - Number(n2);
+
+                 document.querySelector("#resultado").innerHTML = "Resultado: " + resultado;
+        }
+        function multiplicar() {
+            const n1 = document.querySelector("#n1").value;
+                 const n2 = document.querySelector("#n2").value;  
+                 const resultado = Number(n1) * Number(n2);
+
+                 document.querySelector("#resultado").innerHTML = "Resultado: " + resultado;
+        }
+        function dividir() {
+            const n1 = document.querySelector("#n1").value;
+                 const n2 = document.querySelector("#n2").value;  
+                 const resultado = Number(n1) / Number(n2);
+
+                 document.querySelector("#resultado").innerHTML = "Resultado: " + resultado;
+        }
+    </script>
+</body>
+</html>
